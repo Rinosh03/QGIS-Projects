@@ -1,0 +1,325 @@
+﻿Outage_ID,Feeder_ID,Start_DateTime,End_DateTime,Duration_Min,Cause_Category,Cause_Detail,Asset_ID,Customers_Interrupted,Sustained_Flag,Planned_Unplanned,Weather_Flag,Restoration_Action,Latitude,Longitude
+OUT00001,F02,2025-07-13 23:10,2025-07-13 23:41,31,Equipment,Transformer failure,AS0234,270,Y,Planned,N,Switching restoration,45.42443,-75.656374
+OUT00002,F05,2025-10-20 13:45,2025-10-20 14:18,33,Equipment,Switch failure,AS0280,1056,Y,Unplanned,N,Asset replacement,45.252879,-75.736066
+OUT00003,F11,2026-07-08 06:15,2026-07-08 07:38,83,Vegetation,Vegetation encroachment,,1040,Y,Unplanned,N,Asset replacement,45.285066,-75.667605
+OUT00004,F03,2026-04-08 13:30,2026-04-08 15:01,91,Equipment,Switch failure,,666,Y,Unplanned,N,Switching restoration,45.379749,-75.739442
+OUT00005,F02,2026-07-15 12:30,2026-07-15 12:57,27,Equipment,Switch failure,,231,Y,Unplanned,N,Asset replacement,45.419025,-75.659019
+OUT00006,F03,2024-08-29 13:00,2024-08-29 13:34,34,Vehicle,Vehicle-pole collision,,826,Y,Unplanned,N,Switching restoration,45.407627,-75.763572
+OUT00007,F01,2024-12-22 03:15,2024-12-22 06:00,165,Equipment,Loose connection,AS0059,1286,Y,Unplanned,N,Crew repair,45.408533,-75.681081
+OUT00008,F12,2025-07-02 11:45,2025-07-02 12:18,33,Unknown,Under investigation,,531,Y,Unplanned,N,Asset replacement,45.426917,-75.586674
+OUT00009,F02,2024-06-29 03:10,2024-06-29 03:50,40,Unknown,Under investigation,,316,Y,Planned,N,Crew repair,45.435251,-75.651339
+OUT00010,F10,2026-04-08 21:15,2026-04-08 22:10,55,Equipment,Transformer failure,AS0109,1176,Y,Unplanned,N,Vegetation removal,45.363325,-75.650062
+OUT00011,F08,2026-07-14 13:15,2026-07-14 16:25,190,Equipment,Switch failure,AS0244,681,Y,Unplanned,N,Crew repair,45.475809,-75.477507
+OUT00012,F01,2024-01-22 17:00,2024-01-22 17:27,27,Unknown,Under investigation,,421,Y,Unplanned,N,Automatic reclose,45.429442,-75.700906
+OUT00013,F06,2025-08-24 02:05,2025-08-24 03:24,79,Weather,Lightning,,61,Y,Unplanned,Y,Switching restoration,45.314412,-75.90791
+OUT00014,F02,2025-08-21 16:45,2025-08-21 17:28,43,Equipment,Transformer failure,AS0047,1283,Y,Unplanned,N,Vegetation removal,45.449877,-75.65457
+OUT00015,F10,2026-04-05 01:05,2026-04-05 02:31,86,Equipment,Loose connection,AS0209,635,Y,Unplanned,N,Asset replacement,45.403889,-75.642093
+OUT00016,F11,2026-02-14 07:05,2026-02-14 09:02,117,Vehicle,Vehicle-pole collision,,697,Y,Unplanned,N,Asset replacement,45.302431,-75.699479
+OUT00017,F01,2024-09-04 15:05,2024-09-04 15:23,18,Underground Cable,Excavation damage,,85,Y,Unplanned,N,Automatic reclose,45.430705,-75.707301
+OUT00018,F03,2026-03-15 06:05,2026-03-15 06:41,36,Equipment,Switch failure,AS0138,1731,Y,Unplanned,N,Switching restoration,45.382036,-75.753217
+OUT00019,F04,2026-05-06 10:30,2026-05-06 11:02,32,Equipment,Recloser operation,AS0225,101,Y,Unplanned,N,Automatic reclose,45.336778,-75.725162
+OUT00020,F09,2024-07-11 22:30,2024-07-11 22:44,14,Equipment,Recloser operation,,240,Y,Unplanned,N,Asset replacement,45.435666,-75.611438
+OUT00021,F08,2025-10-03 15:30,2025-10-03 16:43,73,Equipment,Loose connection,,481,Y,Unplanned,N,Crew repair,45.437659,-75.489983
+OUT00022,F08,2025-08-07 12:15,2025-08-07 12:52,37,Equipment,Transformer failure,,1064,Y,Unplanned,N,Automatic reclose,45.475834,-75.496496
+OUT00023,F04,2026-04-11 03:05,2026-04-11 04:55,110,Unknown,Under investigation,,497,Y,Unplanned,N,Asset replacement,45.333193,-75.733227
+OUT00024,F05,2025-08-04 21:15,2025-08-04 22:07,52,Equipment,Loose connection,,73,Y,Unplanned,N,Crew repair,45.288685,-75.737603
+OUT00025,F08,2025-08-15 13:20,2025-08-15 15:12,112,Weather,Lightning,,909,Y,Unplanned,Y,Asset replacement,45.456672,-75.469714
+OUT00026,F05,2026-05-08 11:00,2026-05-08 12:11,71,Vegetation,Vegetation encroachment,,972,Y,Unplanned,N,Vegetation removal,45.255902,-75.756922
+OUT00027,F01,2024-09-21 17:10,2024-09-21 19:29,139,Equipment,Recloser operation,,982,Y,Unplanned,N,Switching restoration,45.39979,-75.698434
+OUT00028,F08,2025-07-26 01:10,2025-07-26 01:45,35,Vehicle,Vehicle-pole collision,,165,Y,Unplanned,N,Vegetation removal,45.439576,-75.48416
+OUT00029,F10,2025-05-27 04:15,2025-05-27 05:12,57,Weather,Wind,,695,Y,Unplanned,Y,Asset replacement,45.396534,-75.662017
+OUT00030,F08,2026-02-06 19:30,2026-02-06 21:25,115,Equipment,Transformer failure,AS0182,837,Y,Unplanned,N,Switching restoration,45.474685,-75.489576
+OUT00031,F06,2025-04-24 21:10,2025-04-24 22:24,74,Weather,Freezing rain,,1307,Y,Unplanned,Y,Crew repair,45.314838,-75.902693
+OUT00032,F10,2024-09-07 00:05,2024-09-07 01:00,55,Underground Cable,Cable fault,AS0129,301,Y,Planned,N,Asset replacement,45.382222,-75.655282
+OUT00033,F04,2024-08-29 07:20,2024-08-29 09:31,131,Weather,Freezing rain,,301,Y,Unplanned,Y,Vegetation removal,45.347997,-75.722598
+OUT00034,F06,2026-02-02 15:15,2026-02-02 15:46,31,Underground Cable,Excavation damage,AS0205,480,Y,Unplanned,N,Vegetation removal,45.303428,-75.878272
+OUT00035,F03,2025-03-03 10:10,2025-03-03 11:55,105,Vegetation,Tree contact,,107,Y,Unplanned,N,Vegetation removal,45.375311,-75.732778
+OUT00036,F10,2024-04-17 07:10,2024-04-17 06:45,-25,Animal,Bird contact,,1235,Y,Unplanned,N,Automatic reclose,45.366727,-75.672353
+OUT00037,F06,2024-10-29 00:20,2024-10-28 23:55,-25,Weather,Freezing rain,,1116,Y,Unplanned,Y,Automatic reclose,45.309061,-75.90003
+OUT00038,F05,2025-05-18 19:15,2025-05-18 19:33,18,Equipment,Loose connection,AS0215,122,Y,Unplanned,N,Automatic reclose,45.288398,-75.734505
+OUT00039,F08,2025-05-06 13:30,2025-05-06 14:42,72,Equipment,Switch failure,AS0245,66,Y,Unplanned,N,Crew repair,45.472329,-75.477392
+OUT00040,F06,2024-08-26 22:00,2024-08-27 00:15,135,Weather,Lightning,,856,Y,Unplanned,Y,Asset replacement,45.303486,-75.901086
+OUT00041,F11,2025-08-08 12:10,2025-08-08 12:43,33,Equipment,Switch failure,,341,Y,Unplanned,N,Asset replacement,45.299198,-75.682658
+OUT00042,F10,2024-05-24 18:20,2024-05-24 19:16,56,Unknown,Under investigation,,743,Y,Unplanned,N,Crew repair,45.36717,-75.670635
+OUT00043,F07,2025-03-02 14:00,2025-03-02 14:56,56,Weather,Freezing rain,,726,Y,Unplanned,Y,Switching restoration,45.264205,-75.90657
+OUT00044,F04,2025-09-01 00:15,2025-09-01 02:12,117,Vegetation,Vegetation encroachment,,109,Y,Unplanned,N,Asset replacement,45.336846,-75.740382
+OUT00045,F11,2024-06-28 18:05,2024-06-28 18:35,30,Underground Cable,Excavation damage,,579,Y,Unplanned,N,Switching restoration,45.31261,-75.687105
+OUT00046,F05,2025-03-04 04:20,2025-03-04 05:18,58,Equipment,Transformer failure,AS0092,1085,Y,Planned,N,Vegetation removal,45.251705,-75.742001
+OUT00047,F10,2025-03-09 17:30,2025-03-09 19:22,112,Weather,Freezing rain,,489,Y,Unplanned,Y,Automatic reclose,45.383494,-75.654744
+OUT00048,F06,2025-08-20 22:05,2025-08-20 22:34,29,Underground Cable,Excavation damage,,663,Y,Unplanned,N,Switching restoration,45.29312,-75.876976
+OUT00049,F09,2024-04-28 02:15,2024-04-28 03:27,72,Equipment,Recloser operation,AS0213,402,Y,Unplanned,N,Switching restoration,45.428611,-75.624685
+OUT00050,F09,2026-05-10 08:45,2026-05-10 09:38,53,Vehicle,Vehicle-pole collision,,409,Y,Unplanned,N,Asset replacement,45.404758,-75.624626
+OUT00051,F01,2025-12-30 12:45,2025-12-30 13:57,72,Unknown,Under investigation,,306,Y,Planned,N,Crew repair,45.410779,-75.70704
+OUT00052,F07,2026-04-29 15:20,2026-04-29 19:32,252,Underground Cable,Cable fault,AS0042,1616,Y,Unplanned,N,Asset replacement,45.262155,-75.914537
+OUT00053,F06,2024-02-15 00:20,2024-02-15 01:12,52,Equipment,Recloser operation,AS0091,253,Y,Unplanned,N,Switching restoration,45.31553,-75.90792
+OUT00054,F08,2025-03-25 17:15,2025-03-25 18:11,56,Equipment,Transformer failure,,577,Y,Unplanned,N,Crew repair,45.434064,-75.472514
+OUT00055,F12,2025-08-01 13:10,2025-08-01 13:46,36,Vehicle,Vehicle-pole collision,,918,Y,Unplanned,N,Asset replacement,45.434043,-75.602107
+OUT00056,F03,2025-11-01 03:10,2025-11-01 03:54,44,Vehicle,Vehicle-pole collision,,506,Y,Unplanned,N,Automatic reclose,45.395793,-75.736315
+OUT00057,F12,2025-05-06 12:30,2025-05-06 14:38,128,Animal,Squirrel contact,,120,Y,Unplanned,N,Asset replacement,45.426856,-75.570384
+OUT00058,F01,2026-01-25 04:20,2026-01-25 05:17,57,Vegetation,Tree contact,,380,Y,Unplanned,N,Vegetation removal,45.4313,-75.702142
+OUT00059,F08,2025-01-19 01:20,2025-01-19 02:45,85,Equipment,Switch failure,AS0274,945,Y,Unplanned,N,Automatic reclose,45.455354,-75.505385
+OUT00060,F08,2025-11-26 06:10,2025-11-26 07:32,82,Equipment,Transformer failure,AS0244,54,Y,Unplanned,N,Vegetation removal,45.465125,-75.46628
+OUT00061,F11,2025-11-12 19:45,2025-11-12 21:10,85,Vegetation,Vegetation encroachment,,1390,Y,Unplanned,N,Switching restoration,45.297624,-75.679989
+OUT00062,F01,2024-01-19 16:20,2024-01-19 17:00,40,Vehicle,Vehicle-pole collision,,473,Y,Unplanned,N,Switching restoration,45.428411,-75.714445
+OUT00063,F04,2024-08-12 23:45,2024-08-13 02:31,166,Underground Cable,Excavation damage,AS0189,407,Y,Unplanned,N,Crew repair,45.334248,-75.711753
+OUT00064,F12,2025-12-16 18:00,2025-12-16 18:47,47,Weather,Freezing rain,,161,Y,Unplanned,Y,Switching restoration,45.44377,-75.607386
+OUT00065,F01,2026-04-26 23:20,2026-04-27 01:11,111,Animal,Bird contact,,907,Y,Unplanned,N,Automatic reclose,45.43877,-75.677237
+OUT00066,F08,2025-08-14 03:30,2025-08-14 06:02,152,Weather,Wind,,384,Y,Unplanned,Y,Switching restoration,45.451793,-75.492575
+OUT00067,F08,2026-02-27 00:30,2026-02-27 00:59,29,Equipment,Transformer failure,,488,Y,Unplanned,N,Vegetation removal,45.440771,-75.504646
+OUT00068,F05,2025-06-25 11:05,2025-06-25 12:28,83,Weather,Lightning,,776,Y,Unplanned,Y,Automatic reclose,45.284467,-75.730376
+OUT00069,F02,2025-02-22 18:20,2025-02-22 18:39,19,Unknown,Under investigation,,520,Y,Unplanned,N,Crew repair,45.457975,-75.667013
+OUT00070,F07,2025-07-04 03:30,2025-07-04 07:32,242,Unknown,Under investigation,,1563,Y,Unplanned,N,Switching restoration,45.24845,-75.91541
+OUT00071,F08,2024-02-19 00:15,2024-02-19 01:28,253,Vegetation,Tree contact,,466,Y,Unplanned,N,Crew repair,45.444263,-75.473695
+OUT00072,F03,2025-01-12 01:45,2025-01-12 02:40,55,Unknown,Under investigation,,175,Y,Unplanned,N,Automatic reclose,45.389056,-75.767319
+OUT00073,F03,2024-06-12 16:15,2024-06-12 21:31,316,Weather,Lightning,,172,Y,Unplanned,Y,Asset replacement,45.390084,-75.749909
+OUT00074,F12,2025-06-22 06:20,2025-06-22 07:35,75,Weather,Heavy rain,,749,Y,Unplanned,Y,Asset replacement,45.440887,-75.575216
+OUT00075,F06,2024-08-04 07:05,2024-08-04 07:28,23,Vehicle,Vehicle-pole collision,,1100,Y,Planned,N,Crew repair,45.289387,-75.893381
+OUT00076,F03,2026-01-21 17:45,2026-01-21 18:27,42,Underground Cable,Excavation damage,AS0210,815,Y,Unplanned,N,Crew repair,45.401965,-75.775983
+OUT00077,F08,2026-03-05 17:15,2026-03-05 18:26,71,Vehicle,Vehicle-pole collision,,1064,Y,Unplanned,N,Crew repair,45.456515,-75.479394
+OUT00078,F02,2025-03-12 00:45,2025-03-12 01:50,65,Weather,Heavy rain,,1620,Y,Unplanned,Y,Asset replacement,45.454696,-75.673819
+OUT00079,F10,2026-07-03 15:10,2026-07-03 15:45,35,Underground Cable,Cable fault,AS0272,214,Y,Unplanned,N,Crew repair,45.366163,-75.67941
+OUT00080,F07,2024-04-22 13:00,2024-04-22 13:38,38,Unknown,Under investigation,,638,Y,Unplanned,N,Crew repair,45.239945,-75.912559
+OUT00081,F08,2025-04-06 20:30,2025-04-06 20:50,20,Equipment,Recloser operation,,191,Y,Planned,N,Crew repair,45.459896,-75.473308
+OUT00082,F08,2026-03-04 17:10,2026-03-04 18:34,84,Underground Cable,Cable fault,AS0062,152,Y,Unplanned,N,Crew repair,45.475118,-75.477649
+OUT00083,F08,2026-03-31 17:10,2026-03-31 18:45,95,Equipment,Loose connection,AS0182,329,Y,Unplanned,N,Vegetation removal,45.465107,-75.496433
+OUT00084,F09,2025-10-10 17:45,2025-10-10 18:38,53,Vegetation,Tree contact,,120,Y,Unplanned,N,Automatic reclose,45.43488,-75.595749
+OUT00085,F09,2024-02-26 17:10,2024-02-26 17:40,30,Weather,Freezing rain,,1282,Y,Unplanned,Y,Crew repair,45.40488,-75.618121
+OUT00086,F03,2024-11-18 04:30,2024-11-18 04:46,16,Vehicle,Vehicle-pole collision,,1496,Y,Unplanned,N,Automatic reclose,45.377296,-75.743425
+OUT00087,F06,2024-11-28 19:45,2024-11-28 21:05,80,Vegetation,Vegetation encroachment,,1112,Y,Unplanned,N,Crew repair,45.287104,-75.907902
+OUT00088,F03,2026-01-19 08:10,2026-01-19 08:47,37,Equipment,Recloser operation,AS0095,527,Y,Unplanned,N,Vegetation removal,45.411261,-75.76027
+OUT00089,F10,2025-10-22 01:45,2025-10-22 02:22,37,Animal,Squirrel contact,,317,Y,Unplanned,N,Automatic reclose,45.383623,-75.666972
+OUT00090,F04,2025-10-06 17:45,2025-10-06 18:28,43,Underground Cable,Excavation damage,AS0240,401,Y,Unplanned,N,Automatic reclose,45.338314,-75.736594
+OUT00091,F09,2026-06-16 11:20,2026-06-16 13:10,110,Weather,Freezing rain,,1421,Y,Unplanned,Y,Vegetation removal,45.437639,-75.591139
+OUT00092,F06,2025-05-03 05:15,2025-05-03 06:15,60,Equipment,Loose connection,,906,Y,Unplanned,N,Automatic reclose,45.310079,-75.90172
+OUT00093,F12,2024-01-16 05:20,2024-01-16 06:04,44,Equipment,Switch failure,AS0152,733,Y,Unplanned,N,Switching restoration,45.429031,-75.606377
+OUT00094,F12,2025-06-07 14:45,2025-06-07 16:31,106,Weather,Freezing rain,,230,Y,Unplanned,Y,Vegetation removal,45.442313,-75.588706
+OUT00095,F08,2026-01-14 03:30,2026-01-14 04:20,50,Equipment,Loose connection,,973,Y,Unplanned,N,Vegetation removal,45.453323,-75.472593
+OUT00096,F09,2026-02-10 17:20,2026-02-10 18:21,61,Equipment,Recloser operation,AS0196,298,Y,Unplanned,N,Automatic reclose,45.424251,-75.623493
+OUT00097,F08,2026-06-03 19:15,2026-06-03 20:26,71,Equipment,Transformer failure,AS0096,139,Y,Unplanned,N,Automatic reclose,45.447797,-75.490237
+OUT00098,F11,2024-09-13 20:00,2024-09-13 20:45,45,Animal,Bird contact,,375,Y,Unplanned,N,Crew repair,45.294265,-75.673008
+OUT00099,F06,2024-08-07 08:20,2024-08-07 08:51,31,Weather,Lightning,,1418,Y,Unplanned,Y,Vegetation removal,45.309946,-75.917328
+OUT00100,F03,2025-03-26 15:10,2025-03-26 15:53,43,Weather,Freezing rain,,275,Y,Unplanned,Y,Switching restoration,45.396215,-75.759981
+OUT00101,F-08,2024-07-18 15:00,2024-07-18 18:28,208,Equipment,Switch failure,AS0182,63,Y,Unplanned,N,Asset replacement,45.460935,-75.498105
+OUT00102,Feeder 06,2025-12-11 22:45,2025-12-11 23:07,22,Equipment,Transformer failure,AS0219,1122,Y,Unplanned,N,Asset replacement,45.317645,-75.722397
+OUT00103,f03,2024-07-05 18:20,2024-07-05 19:21,61,Vegetation,Tree contact,,917,Y,Unplanned,N,Switching restoration,45.427259,-75.592888
+OUT00104,F01,2026-03-06 01:45,2026-03-06 02:14,29,Equipment,Recloser operation,,473,Y,Unplanned,N,Vegetation removal,45.423004,-75.709499
+OUT00105,F12,2024-10-26 20:45,2024-10-26 21:15,30,Equipment,Loose connection,AS0154,403,Y,Unplanned,N,Automatic reclose,45.447721,-75.593022
+OUT00106,F02,2026-07-01 02:05,2026-07-01 02:49,44,Underground Cable,Cable fault,AS0047,52,Y,Unplanned,N,Crew repair,45.438354,-75.672065
+OUT00107,F06,2025-07-25 04:20,2025-07-25 04:47,27,Unknown,Under investigation,,718,Y,Unplanned,N,Vegetation removal,45.314425,-75.879703
+OUT00108,F02,2024-05-01 14:30,2024-05-01 15:49,79,Equipment,Transformer failure,,86,Y,Unplanned,N,Automatic reclose,45.431424,-75.646839
+OUT00109,F02,2026-07-25 07:15,2026-07-25 07:22,7,Equipment,Transformer failure,AS0025,1618,Y,Unplanned,N,Switching restoration,45.447382,-75.65061
+OUT00110,F03,2025-08-08 14:15,2025-08-08 15:36,81,Underground Cable,Excavation damage,,711,Y,Unplanned,N,Automatic reclose,45.387733,-75.753146
+OUT00111,F02,2025-07-14 06:00,2025-07-14 06:37,37,Weather,Lightning,,294,Y,Planned,Y,Vegetation removal,45.433392,-75.666015
+OUT00112,F10,2026-06-06 01:10,2026-06-06 02:21,71,Weather,Lightning,,153,Y,Unplanned,Y,Asset replacement,45.376593,-75.666612
+OUT00113,F07,2024-06-23 05:15,2024-06-23 05:37,22,Equipment,Switch failure,AS0246,1337,Y,Unplanned,N,Switching restoration,45.276683,-75.900163
+OUT00114,F04,2025-04-18 19:10,2025-04-19 00:46,336,Weather,Lightning,,342,Y,Unplanned,Y,Automatic reclose,45.318568,-75.713203
+OUT00115,F03,2025-12-16 15:10,2025-12-16 16:35,85,Underground Cable,Cable fault,AS0036,513,Y,Unplanned,N,Asset replacement,45.39499,-75.751242
+OUT00116,F02,2025-11-28 21:00,2025-11-28 21:22,22,Weather,Wind,,1769,Y,Unplanned,Y,Crew repair,45.44838,-75.685606
+OUT00117,F01,2024-11-18 22:00,2024-11-18 22:48,48,Weather,Heavy rain,,766,Y,Unplanned,Y,Automatic reclose,45.411718,-75.69179
+OUT00118,F06,2025-06-02 19:05,2025-06-02 19:48,43,Weather,Lightning,,480,Y,Unplanned,Y,Automatic reclose,45.294068,-75.906404
+OUT00119,F09,2024-06-24 16:05,2024-06-24 16:38,33,Unknown,Under investigation,,680,Y,Planned,N,Switching restoration,45.426877,-75.623552
+OUT00120,F01,2026-02-26 19:00,2026-02-26 20:55,115,Unknown,Under investigation,,298,Y,Unplanned,N,Automatic reclose,45.438845,-75.711492
+OUT00121,F10,2026-03-30 01:10,2026-03-30 03:13,123,Unknown,Under investigation,,381,Y,Planned,N,Automatic reclose,45.386858,-75.675948
+OUT00122,F03,2026-03-08 13:10,2026-03-08 13:21,11,Equipment,Switch failure,,1298,Y,Unplanned,N,Asset replacement,45.402081,-75.770443
+OUT00123,F06,2026-04-10 17:15,2026-04-10 19:07,112,Vegetation,Branch on line,,251,Y,Unplanned,N,Asset replacement,45.304807,-75.886198
+OUT00124,F10,2026-05-01 08:05,2026-05-01 08:21,16,Equipment,Loose connection,AS0093,231,Y,Unplanned,N,Asset replacement,45.372396,-75.663983
+OUT00125,F08,2024-10-03 08:10,2024-10-03 09:31,81,Equipment,Transformer failure,AS0106,782,Y,Unplanned,N,Automatic reclose,45.466299,-75.495957
+OUT00126,F08,2025-06-20 10:10,2025-06-20 11:12,62,Unknown,Under investigation,,535,Y,Unplanned,N,Crew repair,45.473084,-75.480064
+OUT00127,F03,2024-08-07 11:20,2024-08-07 11:59,39,Vehicle,Vehicle-pole collision,,1100,Y,Unplanned,N,Automatic reclose,45.410226,-75.743196
+OUT00128,F01,2026-06-09 01:20,2026-06-09 01:59,39,Vegetation,Branch on line,,312,Y,Unplanned,N,Switching restoration,45.423163,-75.686228
+OUT00129,F04,2026-04-23 21:30,2026-04-23 22:41,71,Underground Cable,Excavation damage,,1326,Y,Unplanned,N,Asset replacement,45.331933,-75.715747
+OUT00130,F01,2025-05-09 15:00,2025-05-09 15:14,14,Animal,Squirrel contact,,761,Y,Unplanned,N,Crew repair,45.422492,-75.714724
+OUT00131,F08,2024-05-05 21:20,2024-05-05 21:53,33,Equipment,Loose connection,AS0266,5848,Y,Unplanned,N,Asset replacement,45.458523,-75.498375
+OUT00132,F03,2026-05-19 22:45,2026-05-19 23:15,30,Underground Cable,Cable fault,,8108,Y,Unplanned,N,Automatic reclose,45.413713,-75.771329
+OUT00133,F06,2024-07-19 20:00,2024-07-19 21:40,100,Weather,Lightning,,284,Y,Planned,Y,Automatic reclose,45.312628,-75.889445
+OUT00134,F06,2026-06-21 13:00,2026-06-21 14:38,98,Underground Cable,Cable fault,AS0265,1490,Y,Unplanned,N,Vegetation removal,45.288733,-75.915367
+OUT00135,F01,2025-10-31 20:10,2025-10-31 20:59,49,Vegetation,Branch on line,,1101,Y,Unplanned,N,Crew repair,45.410757,-75.677036
+OUT00136,F06,2025-02-25 00:00,2025-02-25 00:35,35,Equipment,Transformer failure,AS0231,1449,Y,Unplanned,N,Switching restoration,45.291243,-75.90846
+OUT00137,F05,2025-03-25 05:15,2025-03-25 05:30,15,Vegetation,Vegetation encroachment,,598,Y,Unplanned,N,Switching restoration,45.254486,-75.742833
+OUT00138,F02,2025-09-23 15:15,2025-09-23 15:54,39,Vegetation,Tree contact,,356,Y,Unplanned,N,Crew repair,45.452438,-75.683449
+OUT00139,F08,2024-01-08 08:45,2024-01-08 10:09,84,Equipment,Switch failure,AS0175,361,Y,Unplanned,N,Crew repair,45.445284,-75.483951
+OUT00140,F10,2026-05-19 06:15,2026-05-19 06:48,33,Vehicle,Vehicle-pole collision,,319,Y,Unplanned,N,Asset replacement,45.385888,-75.64143
+OUT00141,F05,2024-01-30 18:05,2024-01-30 18:28,23,Equipment,Switch failure,AS0119,267,Y,Unplanned,N,Crew repair,45.273609,-75.76229
+OUT00142,F03,2025-06-19 14:00,2025-06-19 14:18,18,Equipment,Switch failure,AS0278,359,Y,Unplanned,N,Automatic reclose,45.410386,-75.768234
+OUT00143,F06,2025-07-10 03:20,2025-07-10 05:43,143,Equipment,Switch failure,AS0091,195,Y,Unplanned,N,Automatic reclose,45.321285,-75.876531
+OUT00144,F12,2024-11-07 09:30,2024-11-07 10:58,88,Equipment,Switch failure,,523,Y,Unplanned,N,Automatic reclose,45.429997,-75.60374
+OUT00145,F04,2025-08-22 01:05,2025-08-22 03:52,167,Weather,Freezing rain,,2174,Y,Unplanned,Y,Asset replacement,45.347982,-75.736932
+OUT00146,F04,2026-05-29 18:10,2026-05-29 19:02,52,Vegetation,Branch on line,,166,Y,Unplanned,N,Automatic reclose,45.312546,-75.736814
+OUT00147,F04,2024-11-15 10:05,2024-11-15 11:35,90,Weather,Heavy rain,,549,Y,Planned,Y,Crew repair,45.344628,-75.714275
+OUT00148,F11,2026-02-22 10:00,2026-02-22 10:15,15,Weather,Freezing rain,,153,Y,Unplanned,Y,Crew repair,45.312871,-75.683005
+OUT00149,F01,2025-06-20 22:10,2025-06-21 03:34,324,Weather,Heavy rain,,140,Y,Unplanned,Y,Automatic reclose,45.436514,-75.705294
+OUT00150,F03,2024-08-25 15:30,2024-08-25 15:48,18,Equipment,Transformer failure,AS0126,584,Y,Unplanned,N,Crew repair,45.378052,-75.76841
+OUT00151,F03,2025-05-06 00:00,2025-05-06 00:26,26,Vehicle,Vehicle-pole collision,,1037,Y,Unplanned,N,Automatic reclose,45.381284,-75.775107
+OUT00152,F08,2025-11-29 17:30,2025-11-29 17:54,24,Equipment,Transformer failure,,505,Y,Unplanned,N,Crew repair,45.475789,-75.489776
+OUT00153,F03,2025-09-24 15:00,2025-09-24 15:16,16,Underground Cable,Excavation damage,AS0226,197,Y,Unplanned,N,Asset replacement,45.394602,-75.769506
+OUT00154,F08,2026-04-05 14:00,2026-04-05 14:49,49,Equipment,Transformer failure,AS0192,69,Y,Unplanned,N,Vegetation removal,45.436014,-75.501537
+OUT00155,F11,2025-01-17 21:00,2025-01-17 21:39,39,Vehicle,Vehicle-pole collision,,416,Y,Unplanned,N,Automatic reclose,45.293813,-75.683451
+OUT00156,F04,2025-08-12 15:10,2025-08-12 15:48,38,Equipment,Loose connection,AS0225,1582,Y,Unplanned,N,Vegetation removal,45.319521,-75.720674
+OUT00157,F07,2024-09-18 09:30,2024-09-18 10:07,37,Animal,Bird contact,,1457,Y,Unplanned,N,Automatic reclose,45.257516,-75.920711
+OUT00158,F11,2025-06-16 17:30,2025-06-16 17:56,26,Equipment,Transformer failure,,272,Y,Unplanned,N,Automatic reclose,45.314849,-75.702107
+OUT00159,F04,2024-01-26 03:00,2024-01-26 03:35,35,Vegetation,Branch on line,,1172,Y,Planned,N,Automatic reclose,45.342754,-75.703916
+OUT00160,F09,2024-09-12 13:05,2024-09-12 14:20,75,Vehicle,Vehicle-pole collision,,1608,Y,Unplanned,N,Vegetation removal,45.44482,-75.598352
+OUT00161,F12,2025-12-02 09:05,2025-12-02 10:30,85,Weather,Heavy rain,,983,Y,Unplanned,Y,Asset replacement,45.421677,-75.580012
+OUT00162,F07,2025-12-16 09:15,2025-12-16 09:38,23,Vehicle,Vehicle-pole collision,,71,Y,Unplanned,N,Switching restoration,45.273741,-75.909302
+OUT00163,F12,2024-07-06 18:45,2024-07-06 19:10,25,Equipment,Transformer failure,AS0031,688,Y,Unplanned,N,Switching restoration,45.432567,-75.58075
+OUT00164,F10,2024-08-02 03:20,2024-08-02 05:11,111,Weather,Wind,,95,Y,Unplanned,Y,Crew repair,45.400321,-75.658733
+OUT00165,F09,2025-05-17 23:15,2025-05-17 23:43,28,Vegetation,Branch on line,,141,Y,Unplanned,N,Crew repair,45.417668,-75.61013
+OUT00166,F03,2025-03-11 21:30,2025-03-11 22:05,35,Vehicle,Vehicle-pole collision,,2177,Y,Unplanned,N,Vegetation removal,45.399322,-75.744888
+OUT00167,F10,2024-12-19 01:15,2024-12-19 01:34,19,Equipment,Transformer failure,AS0093,730,Y,Unplanned,N,Automatic reclose,45.36723,-75.667629
+OUT00168,F08,2025-04-26 04:10,2025-04-26 04:42,32,Equipment,Loose connection,AS0106,509,Y,Unplanned,N,Automatic reclose,45.449629,-75.483377
+OUT00169,F05,2026-03-02 14:15,2026-03-02 14:50,35,Equipment,Transformer failure,,839,Y,Unplanned,N,Vegetation removal,45.252123,-75.751709
+OUT00170,F12,2024-08-13 07:45,2024-08-13 08:06,21,Equipment,Switch failure,AS0202,190,Y,Unplanned,N,Switching restoration,45.443544,-75.601889
+OUT00171,F04,2026-05-07 19:00,2026-05-07 19:17,17,Equipment,Freezing rain,,1089,Y,Unplanned,Y,Asset replacement,45.318656,-75.736655
+OUT00172,F02,2025-02-08 12:45,2025-02-08 13:34,49,Equipment,Loose connection,,1935,Y,Planned,N,Crew repair,45.44711,-75.674307
+OUT00173,F09,2025-12-18 03:10,2025-12-18 03:39,29,Vegetation,Tree contact,,57,Y,Unplanned,N,Automatic reclose,45.442195,-75.620215
+OUT00174,F10,2024-04-18 10:30,2024-04-18 11:13,43,Vegetation,Tree contact,,1151,Y,Planned,N,Asset replacement,45.396235,-75.643903
+OUT00175,F03,2024-04-03 12:05,2024-04-03 12:29,24,Animal,Bird contact,,341,Y,Planned,N,Crew repair,45.416197,-75.754533
+OUT00176,F09,2024-01-09 21:15,2024-01-09 21:33,18,Equipment,Switch failure,AS0200,757,Y,Unplanned,N,Automatic reclose,45.416561,-75.618134
+OUT00177,F11,2025-01-21 22:45,2025-01-22 00:04,79,Vehicle,Vehicle-pole collision,,1140,Y,Planned,N,Crew repair,45.286824,-75.679153
+OUT00178,F02,2024-12-23 07:30,2024-12-23 08:01,31,Equipment,Switch failure,,208,Y,Unplanned,N,Switching restoration,45.447111,-75.683055
+OUT00179,F04,2025-08-19 06:10,2025-08-19 10:19,249,Weather,Wind,,356,Y,Unplanned,Y,Vegetation removal,45.333655,-75.731063
+OUT00180,F11,2025-11-25 22:05,2025-11-25 23:14,69,Weather,Heavy rain,,242,Y,Unplanned,Y,Crew repair,45.312125,-75.695906
+OUT00181,F04,2024-07-30 10:10,2024-07-30 10:26,16,Vegetation,Tree contact,,1271,Y,Unplanned,N,Crew repair,45.332365,-75.723065
+OUT00182,F12,2025-01-28 13:05,2025-01-28 14:15,70,Vegetation,Tree contact,,226,Y,Unplanned,N,Switching restoration,45.427229,-75.587876
+OUT00183,F04,2026-02-12 17:00,2026-02-12 17:17,17,Underground Cable,Excavation damage,AS0002,630,Y,Unplanned,N,Crew repair,45.353544,-75.727252
+OUT00184,F06,2026-06-06 08:45,2026-06-06 09:15,30,Vegetation,Vegetation encroachment,,677,Y,Unplanned,N,Vegetation removal,45.297104,-75.902743
+OUT00185,F11,2024-02-01 03:45,2024-02-01 04:28,43,Animal,Bird contact,,998,Y,Unplanned,N,Crew repair,45.286895,-75.665515
+OUT00186,F04,2025-06-30 07:30,2025-06-30 08:20,50,Animal,Bird contact,,504,Y,Unplanned,N,Automatic reclose,45.351589,-75.723891
+OUT00187,F11,2025-06-12 12:15,2025-06-12 13:10,55,Unknown,Under investigation,,26,Y,Unplanned,N,Automatic reclose,45.296927,-75.703577
+OUT00188,F06,2025-08-05 09:05,2025-08-05 09:45,40,Equipment,Switch failure,,1570,Y,Unplanned,N,Vegetation removal,45.292498,-75.881155
+OUT00189,F06,2025-06-20 21:45,2025-06-20 23:20,95,Animal,Bird contact,,70,Y,Unplanned,N,Asset replacement,45.294012,-75.890978
+OUT00190,F05,2025-08-30 11:10,2025-08-30 11:28,18,Vegetation,Vegetation encroachment,,156,Y,Unplanned,N,Switching restoration,45.284464,-75.73256
+OUT00191,F08,2025-04-18 21:45,2025-04-18 23:16,91,Equipment,Switch failure,AS0266,408,Y,Unplanned,N,Automatic reclose,45.462639,-75.47572
+OUT00192,F11,2026-06-17 04:20,2026-06-17 09:49,329,Weather,Freezing rain,,670,Y,Planned,Y,Vegetation removal,45.28619,-75.665055
+OUT00193,F10,2024-10-15 19:45,2024-10-15 21:02,77,Animal,Bird contact,,679,Y,Unplanned,N,Vegetation removal,45.391588,-75.674675
+OUT00194,F08,2025-02-02 11:30,2025-02-02 11:56,26,Underground Cable,Cable fault,AS0045,602,Y,Unplanned,N,Switching restoration,45.446592,-75.476099
+OUT00195,F05,2025-07-28 12:10,2025-07-28 13:04,54,Weather,Heavy rain,,150,Y,Unplanned,Y,Crew repair,45.290133,-75.756606
+OUT00196,F08,2025-03-25 17:00,2025-03-25 17:38,38,Vegetation,Vegetation encroachment,,169,Y,Planned,N,Asset replacement,45.464098,-75.506747
+OUT00197,F10,2025-08-23 11:00,2025-08-23 11:57,57,Animal,Squirrel contact,,725,Y,Unplanned,N,Vegetation removal,45.382379,-75.639094
+OUT00198,F03,2024-02-02 14:30,2024-02-02 15:00,30,Equipment,Switch failure,AS0077,877,Y,Unplanned,N,Asset replacement,45.378555,-75.757717
+OUT00199,F08,2025-12-19 01:00,2025-12-19 06:33,333,Equipment,Switch failure,,509,Y,Planned,N,Vegetation removal,45.468759,-75.479583
+OUT00200,F11,2025-09-27 09:15,2025-09-27 10:47,92,Equipment,Transformer failure,,146,Y,Unplanned,N,Vegetation removal,45.285156,-75.69281
+OUT00201,F04,2025-07-28 02:20,2025-07-28 02:36,16,Equipment,Transformer failure,AS0225,766,Y,Unplanned,N,Vegetation removal,43.7,-79.4
+OUT00202,F10,2026-01-22 16:15,2026-01-22 17:26,71,Equipment,Switch failure,AS0268,446,Y,Unplanned,N,Crew repair,43.71,-79.4
+OUT00203,F12,2026-07-18 17:10,2026-07-18 18:02,52,Underground Cable,Excavation damage,AS0204,127,Y,Unplanned,N,Automatic reclose,45.446772,-75.588825
+OUT00204,F08,2024-01-15 05:10,2024-01-15 05:53,43,Vegetation,Tree contact,,552,Y,Unplanned,N,Asset replacement,45.461978,-75.473875
+OUT00205,F10,2024-12-16 10:15,2024-12-16 12:07,112,Vegetation,Branch on line,,522,Y,Unplanned,N,Switching restoration,45.404042,-75.649763
+OUT00206,F03,2026-05-18 16:30,2026-05-18 17:03,33,Equipment,Switch failure,,1248,Y,Unplanned,N,Automatic reclose,45.412895,-75.751876
+OUT00207,F06,2025-11-28 00:15,2025-11-28 02:13,118,Equipment,Loose connection,AS0221,2147,Y,Unplanned,N,Crew repair,45.31574,-75.902746
+OUT00208,F03,2025-01-08 02:10,2025-01-08 03:47,97,Weather,Wind,,492,Y,Unplanned,Y,Crew repair,45.414448,-75.769786
+OUT00209,F07,2025-10-12 07:15,2025-10-12 07:44,29,Unknown,Under investigation,,98,Y,Planned,N,Switching restoration,45.270736,-75.919057
+OUT00210,F05,2026-07-29 08:15,2026-07-29 09:25,70,Unknown,Under investigation,,198,Y,Unplanned,N,Switching restoration,45.268039,-75.743699
+OUT00211,F01,2025-08-13 22:15,2025-08-13 23:22,67,Equipment,Recloser operation,AS0243,659,Y,Unplanned,N,Crew repair,45.414455,-75.678868
+OUT00212,F08,2024-02-07 08:30,2024-02-07 13:29,299,Equipment,Transformer failure,AS0192,65,Y,Unplanned,N,Vegetation removal,45.447321,-75.500582
+OUT00213,F07,2025-04-06 16:30,2025-04-06 20:03,213,Weather,Wind,,403,Y,Unplanned,Y,Switching restoration,45.262354,-75.901093
+OUT00214,F08,2025-08-10 16:30,2025-08-10 17:02,32,Equipment,Transformer failure,,237,Y,Unplanned,N,Switching restoration,45.458803,-75.463276
+OUT00215,F08,2025-01-14 14:45,2025-01-14 15:46,61,Equipment,Recloser operation,AS0161,697,Y,Unplanned,N,Automatic reclose,45.463046,-75.474344
+OUT00216,F06,2024-02-06 06:05,2024-02-06 07:06,61,Equipment,Recloser operation,AS0231,979,Y,Unplanned,N,Crew repair,45.295375,-75.917953
+OUT00217,F08,2024-05-30 03:15,2024-05-30 04:43,88,Equipment,Loose connection,,698,Y,Unplanned,N,Vegetation removal,45.442259,-75.491949
+OUT00218,F10,2025-12-20 12:10,2025-12-20 12:50,40,Vegetation,Vegetation encroachment,,1489,Y,Unplanned,N,Automatic reclose,45.390823,-75.674521
+OUT00219,F08,2024-04-11 14:10,2024-04-11 14:56,46,Equipment,Loose connection,AS0182,1475,Y,Unplanned,N,Vegetation removal,45.441544,-75.487315
+OUT00220,F12,2026-04-12 14:30,2026-04-12 15:31,61,Unknown,Under investigation,,1720,Y,Unplanned,N,Vegetation removal,45.452818,-75.606782
+OUT00221,F10,2025-05-16 13:15,2025-05-16 14:30,75,weather,Squirrel contact,,77,Y,Unplanned,N,Switching restoration,45.369845,-75.676847
+OUT00222,F02,2024-04-09 00:45,2024-04-09 03:59,194,EQUIPMENT,Heavy rain,,137,Y,Unplanned,Y,Switching restoration,45.460445,-75.675722
+OUT00223,F06,2024-12-28 23:20,2024-12-29 02:45,205,Weather,Heavy rain,,408,Y,Unplanned,Y,Asset replacement,45.311961,-75.913147
+OUT00224,F10,2024-04-03 07:15,2024-04-03 08:14,59,Underground Cable,Cable fault,,500,Y,Unplanned,N,Asset replacement,45.375455,-75.653864
+OUT00225,F04,2024-08-02 17:30,2024-08-02 18:39,69,Weather,Freezing rain,,1926,Y,Unplanned,Y,Asset replacement,45.355185,-75.704521
+OUT00226,F08,2024-12-10 13:20,2024-12-10 15:21,121,Equipment,Recloser operation,AS0244,67,Y,Unplanned,N,Crew repair,45.456462,-75.484796
+OUT00227,F04,2025-05-26 12:20,2025-05-26 13:00,40,Equipment,Loose connection,AS0224,956,Y,Planned,N,Switching restoration,45.347532,-75.729181
+OUT00228,F08,2025-07-20 02:45,2025-07-20 03:33,48,Equipment,Loose connection,AS0070,671,Y,Unplanned,N,Asset replacement,45.451364,-75.474761
+OUT00229,F05,2026-04-16 20:10,2026-04-16 20:40,30,Vegetation,Tree contact,,616,Y,Unplanned,N,Crew repair,45.268312,-75.72612
+OUT00230,F10,2024-08-25 18:20,2024-08-25 18:53,33,Unknown,Under investigation,,820,Y,Unplanned,N,Automatic reclose,45.394123,-75.644454
+OUT00231,F06,2024-01-20 18:30,2024-01-20 18:53,23,Vehicle,Vehicle-pole collision,,676,Y,Unplanned,N,Switching restoration,45.322487,-75.91736
+OUT00232,F02,2025-12-03 00:30,2025-12-03 01:52,82,Vehicle,Vehicle-pole collision,,1450,Y,Unplanned,N,Asset replacement,45.438936,-75.665381
+OUT00233,F04,2026-05-19 06:30,2026-05-19 07:21,51,Equipment,Recloser operation,,328,Y,Unplanned,N,Asset replacement,45.327017,-75.726221
+OUT00234,F11,2026-02-25 07:05,2026-02-25 07:21,16,Equipment,Recloser operation,AS0081,171,Y,Unplanned,N,Asset replacement,45.281088,-75.666946
+OUT00235,F08,2025-10-22 04:05,2025-10-22 04:41,36,Equipment,Transformer failure,AS0182,181,Y,Unplanned,N,Vegetation removal,45.461428,-75.486679
+OUT00236,F03,2024-08-12 14:10,2024-08-12 14:20,10,Animal,Bird contact,,1022,Y,Unplanned,N,Asset replacement,45.38649,-75.741177
+OUT00237,F09,2026-06-10 13:45,2026-06-10 14:29,44,Vegetation,Vegetation encroachment,,955,Y,Unplanned,N,Crew repair,45.440775,-75.61403
+OUT00238,F08,2025-10-13 15:10,2025-10-13 15:32,22,Underground Cable,Excavation damage,AS0070,509,Y,Unplanned,N,Asset replacement,45.462968,-75.479216
+OUT00239,F08,2024-08-13 01:05,2024-08-13 01:51,46,Unknown,Under investigation,,411,Y,Unplanned,N,Crew repair,45.465328,-75.491521
+OUT00240,F10,2024-10-15 04:00,2024-10-15 06:14,134,Underground Cable,Cable fault,AS0093,33,Y,Unplanned,N,Switching restoration,45.388202,-75.681119
+OUT00241,F04,2024-03-15 14:10,2024-03-15 14:47,37,Vehicle,Vehicle-pole collision,,245,Y,Unplanned,N,Automatic reclose,45.334706,-75.743303
+OUT00242,F07,2025-12-01 21:05,2025-12-01 21:27,22,Unknown,Under investigation,,557,Y,Unplanned,N,Automatic reclose,45.266135,-75.903503
+OUT00243,F08,2026-07-19 22:00,2026-07-19 23:04,64,Equipment,Recloser operation,AS0274,22,Y,Unplanned,N,Switching restoration,45.435412,-75.477838
+OUT00244,F08,2025-06-16 19:15,2025-06-16 22:34,199,Equipment,Recloser operation,AS0260,272,Y,Unplanned,N,Switching restoration,45.47172,-75.48189
+OUT00245,F05,2024-09-14 21:15,2024-09-15 01:41,266,Weather,Lightning,,475,Y,Unplanned,Y,Crew repair,45.292728,-75.739206
+OUT00246,F05,2024-02-28 08:00,2024-02-28 09:17,77,Underground Cable,Cable fault,AS0085,232,Y,Unplanned,N,Crew repair,45.268397,-75.722856
+OUT00247,F10,2025-10-19 19:05,2025-10-19 19:43,38,Vegetation,Tree contact,,119,Y,Unplanned,N,Switching restoration,45.367656,-75.63833
+OUT00248,F07,2024-10-23 06:00,2024-10-23 06:22,22,Equipment,Loose connection,AS0187,660,Y,Unplanned,N,Crew repair,45.267929,-75.919024
+OUT00249,F05,2025-05-13 14:30,2025-05-13 21:27,417,Weather,Heavy rain,,429,Y,Unplanned,Y,Crew repair,45.266218,-75.720861
+OUT00250,F08,2025-07-29 03:00,2025-07-29 06:12,192,Weather,Freezing rain,,179,Y,Unplanned,Y,Automatic reclose,45.476271,-75.48398
+OUT00251,F09,2024-02-14 16:15,2024-02-14 17:32,77,Equipment,Recloser operation,AS0178,328,Y,Unplanned,N,Switching restoration,45.407307,-75.597978
+OUT00252,F12,2025-07-15 05:20,2025-07-15 06:26,66,Weather,Heavy rain,,725,Y,Unplanned,Y,Crew repair,45.422054,-75.572185
+OUT00253,F02,2024-12-09 03:10,2024-12-09 03:18,8,Vegetation,Branch on line,,684,Y,Unplanned,N,Vegetation removal,45.424327,-75.669083
+OUT00254,F08,2024-11-04 13:00,2024-11-04 13:44,44,Underground Cable,Cable fault,AS0182,42,Y,Unplanned,N,Vegetation removal,45.436432,-75.504477
+OUT00255,F09,2024-03-09 14:15,2024-03-09 15:26,71,Unknown,Under investigation,,360,Y,Unplanned,N,Vegetation removal,45.4136,-75.59693
+OUT00256,F12,2026-03-22 02:05,2026-03-22 02:37,32,Unknown,Under investigation,,167,Y,Unplanned,N,Switching restoration,45.425555,-75.582726
+OUT00257,F05,2024-09-30 03:20,2024-09-30 04:53,93,Animal,Bird contact,,420,Y,Unplanned,N,Switching restoration,45.277993,-75.750525
+OUT00258,F09,2024-04-24 22:05,2024-04-24 22:43,38,Vehicle,Vehicle-pole collision,,704,Y,Unplanned,N,Asset replacement,45.416488,-75.625085
+OUT00259,F09,2024-12-29 22:45,2024-12-30 00:05,80,Weather,Lightning,,748,Y,Planned,Y,Automatic reclose,45.408266,-75.598298
+OUT00260,F03,2024-02-03 06:15,2024-02-03 06:42,27,Equipment,Switch failure,,1274,Y,Unplanned,N,Crew repair,45.399927,-75.733089
+OUT00261,F09,2025-02-11 20:00,2025-02-11 20:46,46,Vegetation,Tree contact,,362,Y,Unplanned,N,Vegetation removal,45.405806,-75.603756
+OUT00262,F02,2025-02-10 00:05,2025-02-10 02:09,124,Animal,Squirrel contact,,338,Y,Unplanned,N,Crew repair,45.455389,-75.67726
+OUT00263,F04,2025-04-23 01:45,2025-04-23 03:20,95,Weather,Heavy rain,,742,Y,Unplanned,Y,Asset replacement,45.344117,-75.709145
+OUT00264,F03,2025-09-29 10:05,2025-09-29 11:17,72,Weather,Freezing rain,,1129,Y,Unplanned,Y,Vegetation removal,45.402891,-75.756458
+OUT00265,F11,2025-02-02 10:10,2025-02-02 10:43,33,Equipment,Recloser operation,AS0001,40,Y,Planned,N,Asset replacement,45.312274,-75.702902
+OUT00266,F11,2024-08-26 21:05,2024-08-26 21:27,22,Equipment,Switch failure,,1282,Y,Unplanned,N,Asset replacement,45.296048,-75.700531
+OUT00267,F01,2025-09-27 02:05,2025-09-27 03:12,67,Equipment,Switch failure,AS0101,1515,Y,Unplanned,N,Crew repair,45.427987,-75.688471
+OUT00268,F03,2025-11-06 03:05,2025-11-06 04:12,67,Equipment,Transformer failure,AS0148,314,Y,Unplanned,N,Automatic reclose,45.405853,-75.733599
+OUT00269,F06,2024-04-01 21:10,2024-04-02 00:15,185,Weather,Heavy rain,,712,Y,Planned,Y,Switching restoration,45.310115,-75.878833
+OUT00270,F10,2024-09-13 00:10,2024-09-13 01:55,105,Equipment,Recloser operation,AS0019,499,Y,Planned,N,Crew repair,45.392391,-75.68183
+OUT00271,F11,2025-03-20 07:10,2025-03-20 08:24,74,Unknown,Under investigation,,43,Y,Unplanned,N,Switching restoration,45.283343,-75.697584
+OUT00272,F04,2024-06-15 10:05,2024-06-15 10:55,50,Equipment,Transformer failure,AS0004,690,Y,Unplanned,N,Vegetation removal,45.353183,-75.702141
+OUT00273,F12,2025-04-19 10:10,2025-04-19 10:42,32,Animal,Bird contact,,551,Y,Unplanned,N,Automatic reclose,45.430841,-75.604692
+OUT00274,F02,2025-04-04 04:05,2025-04-04 06:00,115,Vegetation,Vegetation encroachment,,207,Y,Unplanned,N,Switching restoration,45.430614,-75.645007
+OUT00275,F09,2024-01-28 06:10,2024-01-28 06:34,24,Animal,Bird contact,,702,Y,Unplanned,N,Switching restoration,45.426089,-75.610371
+OUT00276,F06,2025-02-02 06:30,2025-02-02 07:20,50,Weather,Freezing rain,,387,Y,Unplanned,Y,Switching restoration,45.317081,-75.902131
+OUT00277,F01,2025-05-09 19:20,2025-05-09 20:41,81,Weather,Wind,,1347,Y,Unplanned,Y,Vegetation removal,45.435437,-75.677031
+OUT00278,F07,2025-12-31 10:20,2025-12-31 10:48,28,Vegetation,Vegetation encroachment,,1653,Y,Unplanned,N,Automatic reclose,45.252235,-75.939642
+OUT00279,F08,2025-11-17 01:05,2025-11-17 02:29,84,Equipment,Recloser operation,,967,Y,Unplanned,N,Switching restoration,45.466829,-75.467519
+OUT00280,F08,2026-08-10 21:10,2026-08-10 23:34,144,Equipment,Switch failure,AS0070,491,Y,Unplanned,N,Crew repair,45.44146,-75.483107
+OUT00281,F06,2025-05-08 04:05,2025-05-08 07:16,191,Weather,Freezing rain,,732,Y,Unplanned,Y,Automatic reclose,45.298033,-75.899332
+OUT00282,F01,2025-09-11 14:20,2025-09-11 14:36,16,Vehicle,Vehicle-pole collision,,482,Y,Planned,N,Vegetation removal,45.401831,-75.694808
+OUT00283,F04,2026-06-27 11:45,2026-06-27 15:20,215,Weather,Freezing rain,,305,Y,Unplanned,Y,Automatic reclose,45.344438,-75.7047
+OUT00284,F10,2025-08-12 13:15,2025-08-12 13:35,20,Vegetation,Branch on line,,292,Y,Unplanned,N,Automatic reclose,45.370248,-75.660148
+OUT00285,F07,2025-01-11 07:15,2025-01-11 08:13,58,Equipment,Loose connection,AS0075,1739,Y,Unplanned,N,Switching restoration,45.269972,-75.915917
+OUT00286,F07,2024-04-20 12:05,2024-04-20 13:10,65,Equipment,Recloser operation,AS0042,1486,Y,Unplanned,N,Switching restoration,45.278237,-75.921771
+OUT00287,F05,2024-09-02 06:00,2024-09-02 07:20,80,Equipment,Recloser operation,AS0054,105,Y,Unplanned,N,Switching restoration,45.254581,-75.757955
+OUT00288,F07,2024-06-08 23:15,2024-06-09 00:07,52,Equipment,Recloser operation,,228,Y,Unplanned,N,Asset replacement,45.261739,-75.903365
+OUT00289,F08,2024-08-30 15:10,2024-08-30 15:50,40,Equipment,Switch failure,,804,Y,Unplanned,N,Automatic reclose,45.445614,-75.474771
+OUT00290,F07,2024-04-13 14:10,2024-04-13 17:12,182,Weather,Lightning,,1345,Y,Unplanned,Y,Crew repair,45.250758,-75.927109
+OUT00291,F01,2025-12-17 04:00,2025-12-17 04:55,55,Unknown,Under investigation,,76,Y,Unplanned,N,Asset replacement,45.405329,-75.707157
+OUT00292,F09,2024-12-31 13:15,2024-12-31 13:55,40,Vegetation,Tree contact,,1100,Y,Unplanned,N,Asset replacement,45.403823,-75.621798
+OUT00293,F10,2026-01-03 23:30,2026-01-04 00:05,35,Unknown,Under investigation,,78,Y,Unplanned,N,Automatic reclose,45.364325,-75.672728
+OUT00294,F08,2024-05-18 07:20,2024-05-18 08:31,71,Equipment,Loose connection,,483,Y,Unplanned,N,Asset replacement,45.471808,-75.49589
+OUT00295,F08,2026-05-13 00:05,2026-05-13 02:26,141,Weather,Lightning,,534,Y,Unplanned,Y,Automatic reclose,45.461652,-75.464093
+OUT00296,F06,2026-06-16 06:15,2026-06-16 10:05,230,Vehicle,Vehicle-pole collision,,913,Y,Unplanned,N,Automatic reclose,45.314032,-75.907664
+OUT00297,F06,2025-03-03 05:30,2025-03-03 07:09,99,Weather,Lightning,,1286,Y,Unplanned,Y,Asset replacement,45.323944,-75.878651
+OUT00298,F09,2026-06-26 15:00,2026-06-26 16:15,75,Weather,Wind,,1697,Y,Unplanned,Y,Automatic reclose,45.410952,-75.628234
+OUT00299,F11,2026-03-22 16:45,2026-03-22 17:15,30,Unknown,Under investigation,,546,Y,Unplanned,N,Automatic reclose,45.303367,-75.667224
+OUT00300,F06,2024-11-23 23:00,2024-11-24 02:08,188,Equipment,Loose connection,,801,Y,Unplanned,N,Crew repair,45.322732,-75.890089
+OUT00301,F08,2024-01-13 01:05,2024-01-13 01:50,45,Equipment,Loose connection,AS0182,188,Y,Unplanned,N,Crew repair,45.440433,-75.494278
+OUT00302,F06,2026-01-07 03:05,2026-01-07 10:45,460,Weather,Heavy rain,,948,Y,Unplanned,Y,Asset replacement,45.290755,-75.904321
+OUT00303,F08,2024-08-02 16:10,2024-08-02 18:50,160,Animal,Bird contact,,33,Y,Unplanned,N,Automatic reclose,45.463569,-75.469863
+OUT00304,F01,2024-07-04 21:45,2024-07-04 22:15,30,Equipment,Recloser operation,AS0094,365,Y,Unplanned,N,Automatic reclose,45.437659,-75.707468
+OUT00305,F04,2024-12-10 18:15,2024-12-10 18:44,29,Vehicle,Vehicle-pole collision,,206,Y,Unplanned,N,Automatic reclose,45.315081,-75.744734
+OUT00306,F07,2025-03-20 18:00,2025-03-20 18:21,21,Vegetation,Vegetation encroachment,,951,Y,Unplanned,N,Crew repair,45.256478,-75.923911
+OUT00307,F09,2025-02-16 03:10,2025-02-16 04:02,52,Unknown,Under investigation,,137,Y,Unplanned,N,Crew repair,45.408374,-75.60023
+OUT00308,F09,2024-11-12 00:45,2024-11-12 01:13,28,Equipment,Switch failure,AS0133,39,Y,Unplanned,N,Switching restoration,45.420421,-75.591874
+OUT00309,F01,2025-01-10 23:15,2025-01-11 01:12,117,Vegetation,Tree contact,,457,Y,Unplanned,N,Vegetation removal,45.439322,-75.711575
+OUT00310,F10,2024-08-13 00:45,2024-08-13 01:23,38,Vegetation,Vegetation encroachment,,524,Y,Unplanned,N,Asset replacement,45.394436,-75.655679
+OUT00311,F11,2025-09-01 21:05,2025-09-01 21:41,36,Animal,Bird contact,,1387,Y,Unplanned,N,Asset replacement,45.283981,-75.680951
+OUT00312,F05,2024-09-13 13:10,2024-09-13 14:36,86,Vegetation,Branch on line,,348,Y,Unplanned,N,Automatic reclose,45.292305,-75.741766
+OUT00313,F06,2026-04-16 06:15,2026-04-16 10:08,233,Weather,Heavy rain,,60,Y,Unplanned,Y,Automatic reclose,45.305485,-75.906165
+OUT00314,F06,2025-10-07 02:20,2025-10-07 05:42,202,Weather,Heavy rain,,1547,Y,Unplanned,Y,Asset replacement,45.303627,-75.908226
+OUT00315,F01,2024-10-21 05:20,2024-10-21 05:46,26,Equipment,Transformer failure,AS0072,1690,Y,Unplanned,N,Asset replacement,45.438806,-75.677592
+OUT00316,F08,2025-01-23 03:00,2025-01-23 04:33,93,Equipment,Switch failure,AS0244,510,Y,Unplanned,N,Vegetation removal,45.449097,-75.479306
+OUT00317,F01,2025-11-22 09:20,2025-11-22 10:23,63,Unknown,Under investigation,,724,Y,Unplanned,N,Asset replacement,45.409636,-75.691654
+OUT00318,F01,2024-07-18 13:30,2024-07-18 13:58,28,Animal,Bird contact,,1145,Y,Unplanned,N,Asset replacement,45.442923,-75.715787
+OUT00319,F07,2025-12-02 02:30,2025-12-02 02:44,14,Vehicle,Vehicle-pole collision,,65,Y,Unplanned,N,Asset replacement,45.240086,-75.936167
+OUT00320,F06,2024-10-03 11:45,2024-10-03 14:37,172,Weather,Lightning,,311,Y,Unplanned,Y,Switching restoration,45.328698,-75.887988
+OUT00021,F08,2025-10-03 15:30,2025-10-03 16:43,73,Equipment,Loose connection,,481,Y,Unplanned,N,Crew repair,45.437659,-75.489983
+OUT00086,F03,2024-11-18 04:30,2024-11-18 04:46,16,Vehicle,Vehicle-pole collision,,1496,Y,Unplanned,N,Automatic reclose,45.377296,-75.743425
+OUT00161,F12,2025-12-02 09:05,2025-12-02 10:30,85,Weather,Heavy rain,,983,Y,Unplanned,Y,Asset replacement,45.421677,-75.580012
+OUT00246,F05,2024-02-28 08:00,2024-02-28 09:17,77,Underground Cable,Cable fault,AS0085,232,Y,Unplanned,N,Crew repair,45.268397,-75.722856
